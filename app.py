@@ -16,8 +16,8 @@ class PdfSplitterApp:
         self.root.minsize(900, 620)
 
         self.input_pdf_var = tk.StringVar()
-        self.output_folder_var = tk.StringVar()
-        self.purchasing_folder_var = tk.StringVar()
+        self.output_folder_var = tk.StringVar(value=r"O:\Manufacturing")
+        self.purchasing_folder_var = tk.StringVar(value=r"O:\Purchasing")
 
         self._configure_styles()
         self._build_ui()
